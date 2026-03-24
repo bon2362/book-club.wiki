@@ -10,4 +10,4 @@
 - [Notifications](notifications) — digest queue, cron, Resend
 - [User Profile](user-profile) — drawer, tabs, priorities
 
-_Last updated: 2026-03-22_
+_Last updated: 2026-03-24_
